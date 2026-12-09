@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evergreen</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #222;
+    }
+
+    .sidebar {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 240px;
+      height: 100vh;
+      border-right: 1px solid #e5e5e5;
+      padding: 30px 22px;
+    }
+
+    .logo {
+      color: #246b45;
+      font-size: 27px;
+      font-weight: bold;
+      margin-bottom: 45px;
+    }
+
+    .nav a {
+      display: block;
+      padding: 15px 10px;
+      margin-bottom: 12px;
+      color: #333;
+      text-decoration: none;
+      border-radius: 9px;
+      font-size: 16px;
+    }
+
+    .nav a:hover {
+      background: #edf5ef;
+      color: #246b45;
+    }
+
+    .main {
+      margin-left: 240px;
+      padding: 35px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .feed {
+      width: 100%;
+      max-width: 600px;
+    }
+
+    .welcome {
+      color: #246b45;
+      font-size: 23px;
+      margin-bottom: 25px;
+    }
+
+    .post {
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      margin-bottom: 28px;
+      overflow: hidden;
+    }
+
+    .post-header {
+      padding: 15px;
+      font-weight: bold;
+    }
+
+    .post-image {
+      width: 100%;
+      height: 350px;
+      background: #eaf2eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #246b45;
+    }
+
+    .post-actions {
+      padding: 15px;
+    }
+
+    .like {
+      border: none;
+      background: none;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    .caption {
+      padding: 0 15px 18px;
+    }
+
+    @media (max-width: 700px) {
+      .sidebar {
+        width: 65px;
+        padding: 20px 8px;
+      }
+
+      .logo {
+        font-size: 12px;
+        writing-mode: vertical-rl;
+        margin-bottom: 30px;
+      }
+
+      .nav a {
+        font-size: 12px;
+        padding: 12px 2px;
+      }
+
+      .main {
+        margin-left: 65px;
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="logo">Evergreen</div>
+
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">Explore</a>
+      <a href="#">Messages</a>
+      <a href="#">Notifications</a>
+      <a href="#">Create</a>
+      <a href="#">Profile</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <section class="feed">
+      <h2 class="welcome">Welcome to Evergreen.</h2>
+
+      <article class="post">
+        <div class="post-header">@evergreen</div>
+        <div class="post-image">Your feed starts here.</div>
+        <div class="post-actions">
+          <button class="like">♡</button>
+        </div>
+        <div class="caption">
+          <strong>evergreen</strong> Welcome to a new place to share your world.
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+</body>
+</html>
